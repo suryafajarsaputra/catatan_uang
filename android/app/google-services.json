@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "573132406028",
+    "project_id": "catatan-uang-b943b",
+    "storage_bucket": "catatan-uang-b943b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:573132406028:android:8af0994bc2166da0115d29",
+        "android_client_info": {
+          "package_name": "com.example.catatan_uang"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeYVFIFIA8gShpHem-Gnm-GiOmVdw28PI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
