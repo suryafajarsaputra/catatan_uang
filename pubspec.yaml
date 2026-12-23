@@ -42,6 +42,9 @@ dependencies:
   intl: ^0.20.3
   pdf: ^3.14.0
   printing: ^6.0.0
+  shared_preferences: ^2.3.0
+  share_plus: ^11.0.0
+  audioplayers: ^6.0.0
 
 dev_dependencies:
   flutter_test:
@@ -66,6 +69,8 @@ flutter:
   uses-material-design: true
   assets:
     - assets/meme/
+    - assets/miko/
+    - assets/suara/
 
   # To add assets to your application, add an assets section, like this:
   # assets:
